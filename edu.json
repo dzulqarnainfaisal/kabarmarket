@@ -663,6 +663,22 @@
         "<strong>Cara memutuskan dengan kepala dingin</strong><br>• Baca prospektus atau pengumuman resminya: berapa saham baru diterbitkan, berapa harga pelaksanaannya, dan dana dipakai untuk apa.<br>• Bandingkan harga pelaksanaan dengan harga saham di pasar saat itu.<br>• Hitung kebutuhan dananya dan pastikan memakai uang dingin, bukan uang kebutuhan bulanan.<br>• Kalau tidak mau menambah modal, pertimbangkan menjual haknya selagi masih ada masa perdagangannya, daripada hangus tanpa hasil.<br>Intinya, HMETD adalah hak, bukan kewajiban. Kamu bebas memilih menebus, menjual, atau melepasnya, asalkan keputusan itu diambil setelah membaca rencananya, bukan karena takut ketinggalan."
       ],
       "img": "assets/edu/edu-saham-right-issue.webp"
+    },
+    {
+      "cat": "Crypto",
+      "title": "Apa Itu Market Cap Crypto: Kenapa Harga Koin Murah Belum Tentu Murah",
+      "summary": "Harga satu koin saja tidak cukup untuk menilai mahal atau murah. Kenali market cap, yaitu nilai total sebuah koin, supaya tidak terkecoh harga yang terlihat kecil.",
+      "body": [
+        "Banyak pemula menilai koin hanya dari harga satu kepingnya. Koin seharga ratusan rupiah terasa murah, sedangkan koin seharga jutaan rupiah terasa mahal. Padahal, cara menilai seperti itu bisa menyesatkan, karena setiap koin punya jumlah kepingan yang berbeda-beda.",
+        "<strong>Apa itu market cap?</strong><br>Market cap, singkatan dari market capitalization atau kapitalisasi pasar, adalah nilai total sebuah koin. Rumusnya sederhana: harga satu koin dikali jumlah koin yang beredar. Jumlah koin yang beredar ini disebut circulating supply, artinya koin yang saat ini sudah ada dan bisa diperjualbelikan di pasar.",
+        "<strong>Contoh kasus: dua koin, yang murah justru lebih besar</strong><br>Bayangkan ada dua koin contoh. Koin A harganya Rp1.000 per keping, dan jumlah yang beredar 1 miliar keping. Nilai totalnya Rp1.000 dikali 1 miliar, hasilnya Rp1 triliun. Koin B harganya Rp100.000 per keping, jauh lebih mahal per keping, tetapi jumlah yang beredar hanya 1 juta keping. Nilai totalnya Rp100.000 dikali 1 juta, hasilnya Rp100 miliar. Jadi, Koin A yang terlihat murah sebenarnya bernilai total sepuluh kali lebih besar daripada Koin B.",
+        "Analoginya seperti kue. Satu kue besar yang dipotong menjadi 1.000 potong akan punya harga per potong yang kecil. Kue yang lebih kecil tetapi hanya dipotong menjadi 10 potong bisa punya harga per potong yang lebih besar. Harga per potong tidak memberi tahu ukuran kue secara keseluruhan. Begitu juga koin: harga per keping tidak memberi tahu nilai totalnya.",
+        "<strong>Kenapa ini penting buat pemula?</strong><br>• Koin berharga kecil belum tentu mudah naik berkali-kali lipat. Kalau nilai totalnya sudah sangat besar, harga naik dua kali lipat saja berarti nilai totalnya ikut menjadi dua kali lipat, dan itu butuh uang masuk yang sangat besar.<br>• Koin dengan nilai total kecil biasanya harganya lebih mudah bergerak naik dan turun secara tajam, karena uang yang masuk atau keluar dalam jumlah yang sama terasa lebih besar pengaruhnya.<br>• Membandingkan dua koin lebih adil kalau melihat nilai totalnya, bukan hanya harga per keping.",
+        "<strong>Circulating supply, total supply, dan max supply</strong><br>Selain koin yang beredar, ada juga total supply, yaitu semua koin yang sudah dibuat, termasuk yang masih dikunci dan belum beredar. Ada pula max supply, yaitu batas jumlah koin terbanyak yang akan pernah ada, kalau koin itu memang punya batas. Kalau masih banyak koin yang belum beredar dan suatu saat dilepas ke pasar, jumlah yang beredar bertambah. Itu bisa menekan harga kalau permintaan tidak ikut bertambah.",
+        "<strong>Market cap besar bukan jaminan aman</strong><br>Nilai total yang besar memang menunjukkan koin itu sudah banyak dimiliki dan diperdagangkan orang. Tetapi itu bukan jaminan harganya tidak bisa turun, dan bukan jaminan proyeknya bagus. Sebaliknya, nilai total yang kecil bukan berarti koinnya jelek, hanya saja risikonya biasanya lebih besar karena harganya lebih mudah bergejolak.",
+        "Jadi, sebelum membeli koin, jangan hanya bertanya berapa harga satu kepingnya. Lihat juga tiga hal ini bersama-sama:<br>• harga satu koin,<br>• jumlah koin yang beredar,<br>• dan nilai totalnya atau market cap.<br>Dengan begitu, kamu tidak lagi terkecoh oleh koin yang terlihat murah padahal nilai totalnya sudah sangat besar."
+      ],
+      "img": "assets/edu/edu-crypto-market-cap.webp"
     }
   ]
 }
