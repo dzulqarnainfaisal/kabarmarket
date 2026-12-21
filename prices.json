@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-21T03:55:50.797Z",
+  "updated": "2026-12-21T11:18:43.793Z",
   "items": {
     "IHSG": {
-      "value": 5189.575,
-      "change": 1.35
+      "value": 5191.832,
+      "change": 1.39
     },
     "USD/IDR": {
-      "value": 18405,
-      "change": -0.01
+      "value": 18393,
+      "change": -0.08
     },
     "BBCA": {
       "value": 5975,
@@ -18,16 +18,16 @@
       "change": 3.45
     },
     "BMRI": {
-      "value": 3940,
-      "change": 2.6
+      "value": 3950,
+      "change": 2.86
     },
     "TLKM": {
-      "value": 2180,
-      "change": 0
+      "value": 2170,
+      "change": -0.46
     },
     "ASII": {
-      "value": 5600,
-      "change": 0.45
+      "value": 5650,
+      "change": 1.35
     },
     "S&P 500": {
       "value": 7301.33,
