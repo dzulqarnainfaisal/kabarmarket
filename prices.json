@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-24T14:37:28.586Z",
+  "updated": "2026-12-24T20:15:22.184Z",
   "items": {
     "IHSG": {
       "value": 5189.205,
       "change": 2.53
     },
     "USD/IDR": {
-      "value": 18425,
-      "change": -0.02
+      "value": 18347,
+      "change": -0.44
     },
     "BBCA": {
       "value": 5950,
@@ -30,8 +30,8 @@
       "change": 1.35
     },
     "S&P 500": {
-      "value": 7409.33,
-      "change": 2.96
+      "value": 7430.93,
+      "change": 3.26
     }
   }
 }
