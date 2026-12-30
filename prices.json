@@ -1,25 +1,25 @@
 {
-  "updated": "2026-12-30T02:52:20.136Z",
+  "updated": "2026-12-30T10:01:46.719Z",
   "items": {
     "IHSG": {
-      "value": 5126.8,
-      "change": -1.15
+      "value": 5151.489,
+      "change": -0.67
     },
     "USD/IDR": {
-      "value": 18458,
-      "change": 0.05
+      "value": 18480,
+      "change": 0.17
     },
     "BBCA": {
-      "value": 6025,
-      "change": 0.84
+      "value": 6050,
+      "change": 1.26
     },
     "BBRI": {
-      "value": 3080,
-      "change": 3.7
+      "value": 3060,
+      "change": 3.03
     },
     "BMRI": {
-      "value": 4030,
-      "change": 1.77
+      "value": 4040,
+      "change": 2.02
     },
     "TLKM": {
       "value": 2170,
