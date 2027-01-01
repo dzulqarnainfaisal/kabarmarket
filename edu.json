@@ -808,6 +808,21 @@
         "<strong>Tips untuk pemula</strong><br>• Mulailah dari saham yang bisnisnya kamu pahami dan perusahaannya sudah lama dikenal, bukan dari yang sedang viral.<br>• Jangan membeli saham gorengan hanya karena harganya naik cepat hari ini. Kenaikan yang tidak didukung kinerja perusahaan sering berakhir dengan penurunan yang sama cepatnya.<br>• Ingat batas ARA dan ARB: saham yang sedang digoreng sering mentok di batas atas lalu sulit dijual saat berbalik arah, seperti dibahas di materi ARA dan ARB.<br>• Tetap gunakan uang dingin dan jangan menaruh semua dana di satu saham saja, walau saham itu sudah blue chip.<br>Mengelompokkan saham bukan soal memberi label bagus atau jelek, melainkan soal memahami karakter. Blue chip itu tenang, second liner itu bertumbuh, dan saham gorengan itu bergejolak. Kalau kamu tahu karakter yang kamu pegang, kamu tidak lagi kaget saat harganya bergerak, dan keputusanmu jadi lebih tenang."
       ],
       "img": "assets/edu/edu-saham-blue-chip-gorengan.webp"
+    },
+    {
+      "cat": "Crypto",
+      "title": "Apa Itu Seed Phrase dan Private Key: Kunci Aset Kripto Kamu",
+      "summary": "Seed phrase dan private key adalah kunci yang membuktikan kamu pemilik aset kripto. Kalau hilang atau bocor, asetmu bisa hilang dan tidak bisa dipulihkan.",
+      "body": [
+        "Bayangkan aset kriptomu disimpan di sebuah brankas. Brankas itu tidak bisa dibuka dengan KTP atau email, melainkan hanya dengan satu kunci khusus. Di dunia kripto, kunci itu bernama private key, dan cadangannya bernama seed phrase. Siapa pun yang memegang kunci itu, dialah yang bisa membuka brankas dan memindahkan isinya.",
+        "<strong>Private key</strong><br>Private key adalah kode rahasia yang membuktikan kamu adalah pemilik sebuah alamat wallet. Kode ini dipakai untuk menandatangani transaksi, misalnya saat kamu mengirim koin ke orang lain. Karena itu private key harus dirahasiakan seperti kunci rumah. Kalau orang lain memilikinya, dia bisa memindahkan asetmu tanpa perlu izin darimu.",
+        "<strong>Seed phrase</strong><br>Seed phrase adalah deretan 12 atau 24 kata yang diberikan saat kamu pertama kali membuat wallet. Kata-kata ini adalah cadangan utama walletmu. Dari seed phrase, semua private key di wallet itu bisa dibuat ulang. Jadi kalau HP kamu hilang atau rusak, kamu bisa memulihkan wallet dan asetmu di HP baru hanya dengan memasukkan seed phrase yang sama, sesuai urutannya.",
+        "<strong>Contoh kasus: tawaran bantuan yang minta foto seed phrase</strong><br>Andi baru membuat wallet dan menulis seed phrase-nya di kertas, lalu menyimpannya di laci meja. Suatu hari ada yang mengirim pesan mengaku dari tim support dan meminta foto seed phrase Andi dengan alasan mau membantu mengecek saldo yang error. Andi menolak, karena dia ingat aturannya: tim support asli tidak pernah meminta seed phrase. Sama seperti tukang kunci yang tidak akan pernah meminta kunci rumahmu lewat chat, siapa pun yang meminta seed phrase hampir pasti berniat buruk.",
+        "<strong>Cara menyimpan seed phrase dengan aman</strong><br>• tulis di kertas dan simpan di tempat yang aman di rumah, misalnya di dalam laci terkunci atau brankas kecil<br>• jangan difoto dan jangan disimpan di galeri HP, catatan HP, email, atau penyimpanan cloud<br>• jangan pernah mengetiknya di website, formulir, atau kolom chat apa pun<br>• jangan dibagikan ke siapa pun, termasuk orang yang mengaku dari tim support atau dari exchange",
+        "<strong>Kalau hilang atau bocor, apa yang terjadi?</strong><br>Berbeda dengan password akun yang bisa direset lewat email, seed phrase tidak punya tombol lupa password. Kalau seed phrase hilang dan HP kamu rusak, aset di wallet itu tidak bisa dipulihkan oleh siapa pun, termasuk pembuat walletnya. Sebaliknya, kalau seed phrase bocor atau kamu curiga sudah dilihat orang lain, segera pindahkan semua asetmu ke wallet baru dengan seed phrase yang baru, lalu simpan seed phrase baru itu dengan cara yang aman.",
+        "Intinya, di kripto tidak ada bank atau petugas yang bisa mengembalikan asetmu kalau kuncinya hilang. Private key dan seed phrase adalah bukti kepemilikanmu, jadi jagalah seperti kamu menjaga kunci rumah. Selama kuncinya aman dan hanya kamu yang tahu, asetmu tetap berada di tanganmu."
+      ],
+      "img": "assets/edu/edu-crypto-seed-phrase.webp"
     }
   ]
 }
